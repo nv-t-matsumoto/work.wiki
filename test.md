@@ -1,0 +1,1 @@
+候補1|https://www.google.co.jp/amp/s/s.tabelog.com/osaka/A2701/A270101/27070799/top_amp/
